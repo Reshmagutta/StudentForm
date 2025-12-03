@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background-color: #fff;
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+            width: 400px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        form input, form select {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+        }
+
+        form input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        form input[type="submit"]:hover {
+            background-color: #45a049;
+        }
+
+        label {
+            font-weight: bold;
+            margin-bottom: 5px;
+            display: block;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Counselling Form</h2>
+    <h3>1.Student Information</h3>
+    <form action="RegisterServlet" method="post">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" >
+
+        <label for="rollNumber">Roll Number:</label>
+        <input type="text" id="rollNumber" name="rollNumber" >
+
+        <label for="gender">Gender</label>
+        <select id="gender" name="gender" required>
+            <option value="">--Select Gender--</option>
+            <option value="Male">Male</option>
+            <option value="Female">Female</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <label for="branch">Branch</label>
+<select id="branch" name="branch" required>
+    <option value="">--Select Branch--</option>
+    <option value="CSE">CSE</option>
+    <option value="CSE(AI/ML)">CSE(AI/ML)</option>
+    <option value="CSE(DS)">CSE(DS)</option>
+    <option value="CSE(CS)">CSE(CS)</option>
+    <option value="ECE">ECE</option>
+    <option value="EEE">EEE</option>
+    <option value="MECH">MECH</option>
+    <option value="CIVIL">CIVIL</option>
+</select>
+
+<label for="yearSemester">Year / Semester</label>
+<select id="yearSemester" name="yearSemester" required>
+    <option value="">--Select Year/Semester--</option>
+    <option value="1st Year / 1st Sem">1st Year / 1st Sem</option>
+    <option value="1st Year / 2nd Sem">1st Year / 2nd Sem</option>
+    <option value="2nd Year / 3rd Sem">2nd Year / 3rd Sem</option>
+    <option value="2nd Year / 4th Sem">2nd Year / 4th Sem</option>
+    <option value="3rd Year / 5th Sem">3rd Year / 5th Sem</option>
+    <option value="3rd Year / 6th Sem">3rd Year / 6th Sem</option>
+    <option value="4th Year / 7th Sem">4th Year / 7th Sem</option>
+    <option value="4th Year / 8th Sem">4th Year / 8th Sem</option>
+</select>
+        
+
+        <label for="contactNumber">Contact Number</label>
+        <input type="text" id="contactNumber" name="contactNumber" >
+
+        <input type="submit" value="Register">
+    </form>
+</div>
+
+</body>
+</html>
